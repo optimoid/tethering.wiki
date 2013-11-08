@@ -6,6 +6,7 @@ Although socks5 allows connecting to remote host without resolving to IP address
 
 Since current proxy only supports socks5, tordns_enable should set as false. In Mavericks, DNS configuration under ad hoc network will be treated as scoped DNS (You can confirm it by running scutil --dns in terminal). 
 
+----
 Current workaround is to add a file with domain name to /etc/resolver directory.
 
 eg, you want to ssh://foo.com
@@ -16,5 +17,8 @@ _**nameserver**  iPhone IP_
 
 When you ping foo.com, it should resolve host name by DNS server on iPhone. Now you can run tsocks ssh foo.com
 
+----
+Update on Nov 08,2013
+The problem is fixed by patching tsocks. Please use patched version from https://github.com/rickyzhang82/tsocks_dnsdirect.
 
 
