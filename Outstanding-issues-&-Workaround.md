@@ -1,0 +1,20 @@
+###1. Unable to use tsocks to socksify ssh in Mavericks, when using ad hoc network to connect to iPhone
+
+ssh complaint that ssh server host name can't be resolved. In one word, the problem should blame on Mavericks DNS configuration. 
+
+Although socks5 allows connecting to remote host without resolving to IP address, ssh client in Mac use getaddrinfo to resolve host name to IP address before connecting. tsocks did override getaddrinfo and gethostbyname functions. But the handling depends on configuration parameter tordns_enable in tsocks.conf. If tordns_enable is false, tsocks resolve it by local DNS configuration. If tordns_enable is true, tsocks send DNS resolve command over socks4A protocol.
+
+Since current proxy only supports socks5, tordns_enable should set as false. In Mavericks, DNS configuration under ad hoc network will be treated as scoped DNS (You can confirm it by running scutil --dns in terminal). 
+
+Current workaround is to add a file with domain name to /etc/resolver directory.
+
+eg, you want to ssh://foo.com
+
+Add a file named "com" to /etc/resolver:
+
+_**nameserver**  iPhone IP_
+
+When you ping foo.com, it should resolve host name by DNS server on iPhone. Now you can run tsocks ssh foo.com
+
+
+
