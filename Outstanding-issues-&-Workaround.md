@@ -22,3 +22,9 @@ Update on Nov 08,2013
 The problem is fixed by patching tsocks. Please use patched version from https://github.com/rickyzhang82/tsocks_dnsdirect.
 
 
+### 2. Firefox dones't resolve host name
+
+For firefox, you need to go to URL type "about:config", set flag network.proxy.socks_remote_dns is true. It should resolve your DNS problem in firefox. Socks5 protocol allow connects with host name.
+
+
+
