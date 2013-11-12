@@ -26,5 +26,13 @@ The problem is fixed by patching tsocks. Please use patched version from https:/
 
 For firefox, you need to go to URL type "about:config", set flag network.proxy.socks_remote_dns is true. It should resolve your DNS problem in firefox. Socks5 protocol allow connects with host name.
 
+----
+### 3. Chrome isn't working via tsocks
 
+Chrome may not use POSIX socket C API. Thus, tsocks Chrome in command line did not work. 
+
+However, I confirm that tethering works in Mavericks command line, if you provide proxy settings:
+/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --proxy-server="socks5://192.168.1.3:1080" 
+
+It will uses your socks5 setting, instead of using system wide proxy setting.
 
