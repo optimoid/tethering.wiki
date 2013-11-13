@@ -9,7 +9,7 @@ This project is intended to develop tethering tools over iPhone without jailbrea
 
 ## What is new?
 
-So far I added three new features:
+So far I have added the following new features:
 
 1. Naive update on GUI which supports 4 inch iPhone 5s.
 
