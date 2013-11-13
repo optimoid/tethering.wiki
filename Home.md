@@ -2,7 +2,7 @@
 
 This project is intended to develop tethering tool kits over iPhone without jailbreaking. It is forked from https://code.google.com/p/iphone-socks-proxy/. Current focus is to make this up-to-date, support new iOS and add some new features.
 
-## Requirement
+## What is requirement?
 * Registered iOS developer certificate 
 * iPhone without jailbreak
 * Xcode  
