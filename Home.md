@@ -1,8 +1,6 @@
-Welcome to the tethering wiki!
-
 This project is intended to develop tethering tools over iPhone. It is forked from https://code.google.com/p/iphone-socks-proxy/
 
-Current focus is to make this tool up-to-date, supports new iOS and add some new features.
+Current focus is to make this tool up-to-date and support new iOS and add some new features.
 
 So far I added three new ones:
 
