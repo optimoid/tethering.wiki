@@ -1,8 +1,15 @@
-# What is it?
+## What is it?
 
 This project is intended to develop tethering tools over iPhone without jailbreaking. It is forked from https://code.google.com/p/iphone-socks-proxy/. Current focus is to make this tool up-to-date, support new iOS and add some new features.
 
-So far I added three new ones:
+## Requirement
+* Registered iOS developer certificate 
+* iPhone without jailbreak
+* Xcode  
+
+## What is new?
+
+So far I added three new features:
 
 1. Naive update on GUI which supports 4 inch iPhone 5s.
 
@@ -10,15 +17,16 @@ So far I added three new ones:
 
 3. **[Updated on Nov 10, 2013]** To use SSH by socksify tsocks, I applied a patch for Mac port version tsocks. See my repo https://github.com/rickyzhang82/tsocks_dnsdirect.
 
+## What is Next?
+
 Planned new features under development:
 
-1. Http proxy.
+1. Add HTTP proxy. This is for iPad device which only support HTTP proxy.
 
 2. Refactor GUI to be more user friendly.
 
------------
+## Additional Links
 
 [Configuration](https://github.com/rickyzhang82/tethering/wiki/Configuration)
 
 [Outstanding issues & Workaround](https://github.com/rickyzhang82/tethering/wiki/Outstanding-issues-&-Workaround)
-
