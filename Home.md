@@ -1,6 +1,6 @@
-This project is intended to develop tethering tools over iPhone. It is forked from https://code.google.com/p/iphone-socks-proxy/
+# What is it?
 
-Current focus is to make this tool up-to-date and support new iOS and add some new features.
+This project is intended to develop tethering tools over iPhone without jailbreaking. It is forked from https://code.google.com/p/iphone-socks-proxy/. Current focus is to make this tool up-to-date, support new iOS and add some new features.
 
 So far I added three new ones:
 
