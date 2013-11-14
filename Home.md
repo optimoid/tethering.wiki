@@ -6,6 +6,7 @@ This project is intended to develop tethering tool kits over iPhone without jail
 * Registered iOS developer certificate 
 * iPhone without jailbreak
 * Xcode  
+* Wifi network, either Ad hoc network created by your computer or portable wifi router.
 
 ## What is new?
 
