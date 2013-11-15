@@ -1,6 +1,8 @@
 ##  Use case 1: 
 
-Create Ad-hoc wifi network in your PC. Connect your iPhone to this wifi network. Please don't set up DNS or router in your iPhone wifi setting. Otherwise, tethering will fail.
+Create Ad-hoc wifi network in your PC. 
+
+Connect your iPhone to this wifi network. Please don't set up DNS or router in your iPhone wifi setting. Otherwise, tethering will fail.
 
 In this use case, you can only share your iPhone proxy with only one device. 
 
@@ -12,8 +14,12 @@ For other network application using BSD POSIX socket API, you are able to use ts
  
 ## Use case 2:
 
-Create wifi network in your router. Connect your devices and iPhone to this network. You will use your iPhone as proxy and DNS server.
+Create wifi network in your router. 
 
-In this use case, you can share your iPhone connections to many devices. 
+Connect your devices and iPhone to this network. You will use your iPhone as proxy and DNS server.
+
+In this use case, you can share your iPhone LTE connections to many devices. 
 
 For Mac users, set up your DNS server point to iPhone. It works perfectly with DNS and default proxy configuration provided by Mavericks. You can always fall back to tscoks if Mavericks doesn't socksify your application.
+
+I have confirmed this use case with portable wifi router (HooToo® TripMate HT-TM01 Wireless N150 Portable Travel Router). Mavericks system wide socks proxy connection can make the following apps: Safari, Mail and Evernote connect through iPhone socks5 proxy.
