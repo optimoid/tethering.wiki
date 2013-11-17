@@ -1,4 +1,7 @@
-##  Use case 1: 
+Depending on how you create a wifi network, there are two different use cases. Use case 2 is perfect way to use this tethering tool for Macbook air. However, you need an additional portable wifi router.
+
+
+##  Use case 1
 
 Create Ad-hoc wifi network in your PC. 
 
@@ -12,7 +15,7 @@ Although system wide proxy failed, you are still able to use Firefox and Chrome 
 
 For other network application using BSD POSIX socket API, you are able to use tsocks to socksify application. I have added my additional patch to tsocks in my another github [tsocks project] (https://github.com/rickyzhang82/tsocks_dnsdirect)
  
-## Use case 2:
+## Use case 2
 
 Create wifi network in your router. 
 
