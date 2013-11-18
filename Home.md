@@ -14,7 +14,7 @@ So far I have added the following new features:
 
 1. Naive update on GUI which supports 4 inch iPhone 5s.
 
-2. Add modified version of forwarding DNS server from TOR project. This local DNS server connects to remote DNS over TCP. It can also pass through socks5 proxy. This comes in handy for use case where you use portable WI-FI router to share your un-jailbreak iPhone connection with multiple devices.
+2. Add DNS forwarder on iPhone. This DNS server is modified version of forwarding DNS server from TOR project. This local DNS server connects to remote DNS over TCP. It can also pass through socks5 proxy. This comes in handy for use case where you use portable WI-FI router to share your un-jailbreak iPhone connection with multiple devices.
 
 3. **[Updated on Nov 10, 2013]** To use SSH by socksify tsocks, I applied a patch for Mac port version tsocks. See my repo https://github.com/rickyzhang82/tsocks_dnsdirect.
 
