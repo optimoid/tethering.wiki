@@ -29,5 +29,5 @@ Planned new features under development:
 ## Additional Links
 
 [Configuration](https://github.com/rickyzhang82/tethering/wiki/Configuration)
-
+[Debugging](https://github.com/rickyzhang82/tethering/wiki/Debugging)
 [Outstanding issues & Workaround](https://github.com/rickyzhang82/tethering/wiki/Outstanding-issues-&-Workaround)
