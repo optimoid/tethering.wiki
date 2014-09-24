@@ -18,7 +18,7 @@ So far I have added the following new features:
 
 3. **[Updated on Nov 10, 2013]** To use SSH by socksify tsocks, I applied a patch for Mac port version tsocks. See my repo https://github.com/rickyzhang82/tsocks_dnsdirect.
 
-4. **[Updated on Sep 23, 2014]** I found an alliterative way to provide http proxy through delegate.
+4. **[Updated on Sep 23, 2014]** I found an alliterative way to provide http proxy through delegate. See bullet point 4 in https://github.com/rickyzhang82/tethering/wiki/Outstanding-issues-&-Workaround
 
 ## What is Next?
 
