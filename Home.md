@@ -20,6 +20,7 @@ So far I have added the following new features:
 
 4. **[Updated on Sep 23, 2014]** I found an alliterative way to provide http proxy through delegate. See bullet point 4 in https://github.com/rickyzhang82/tethering/wiki/Outstanding-issues-&-Workaround
 
+5. **[Updated on Aug 15, 2015]** Added support for iPad tethering. In iPad wifi setting, enter socks.pac url==> http://iphone_ip:8080/socks.pac.
 
 ## What is Next?
 
