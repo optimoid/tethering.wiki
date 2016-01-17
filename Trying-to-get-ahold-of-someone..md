@@ -1,0 +1,1 @@
+Sorry trying to figure out how to get a hold of you. Do you have the app running on iOS 8 still, or are you running it on iOS 9? Trying to run it on 9 but having trouble. Just from initial build there is 24 errors going to try to fix all of them and see what happens.
